@@ -1,0 +1,13 @@
+{
+  "llamaBinDir": "/Users/erichhxf/Develop/ai/frameworks/llama.cpp/build/bin",
+  "modelsDir": "/Users/erichhxf/Projects/softwares",
+  "server": {
+    "host": "0.0.0.0",
+    "port": 7641
+  },
+  "params": {
+    "jinja": true,
+    "noMmap": true,
+    "flashAttn": true
+  }
+}
